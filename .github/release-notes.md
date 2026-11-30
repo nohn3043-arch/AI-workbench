@@ -2,6 +2,8 @@
 
 安装包版本 / Installer version: **1.0.6.0**
 
+> 适用于公开版 1.0；安装包内部版本为 1.0.6.0。
+
 ### 安装 / Installation
 
 1. 下载 `AIWorkbench-dev.cer`，以管理员身份执行：
