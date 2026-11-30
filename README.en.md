@@ -1,6 +1,6 @@
 # AI Workbench User Guide
 
-[中文](README.zh-CN.md) | **English** | [Home](README.md)
+[中文](README.md) | **English**
 
 AI Workbench is a Windows desktop launcher that keeps your local AI tools in one place, with categories, search, running status and a daily sign-in checklist.
 

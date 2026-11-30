@@ -15,5 +15,5 @@ The MSIX is signed with a self-signed development certificate. Install the inclu
 `AIWorkbench-dev.cer` into the local machine's Trusted Root store before installing.
 
 完整说明 / Full guide:
-[中文](https://github.com/nohn3043-arch/AI-workbench/blob/main/README.zh-CN.md) ·
+[中文](https://github.com/nohn3043-arch/AI-workbench/blob/main/README.md) ·
 [English](https://github.com/nohn3043-arch/AI-workbench/blob/main/README.en.md)
