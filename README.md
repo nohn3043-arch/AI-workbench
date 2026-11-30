@@ -9,9 +9,10 @@ A Windows desktop launcher that puts your local AI tools in one place.
 
 ## Download / 下载
 
-- [AI Workbench 1.0.6.0 (MSIX)](AIWorkbench-1.0.6.0.msix) — 87,076,420 bytes
-- [Public signing certificate](AIWorkbench-dev.cer)
-- [SHA-256 checksums](SHA256SUMS.txt)
+- [Latest release](https://github.com/nohn3043-arch/AI-workbench/releases/latest)
+- [AI Workbench 1.0.6.0 (MSIX)](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-1.0.6.0.msix) — 87,076,420 bytes
+- [Public signing certificate](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-dev.cer)
+- [SHA-256 checksums](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt)
 
 > This build is signed with a self-signed development certificate. Install the included
 > `AIWorkbench-dev.cer` into the local machine's Trusted Root store before installing the MSIX.

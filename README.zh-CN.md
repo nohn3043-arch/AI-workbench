@@ -12,9 +12,9 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 ## 下载
 
-- [AIWorkbench-1.0.6.0.msix](AIWorkbench-1.0.6.0.msix)（87,076,420 字节）
-- [AIWorkbench-dev.cer](AIWorkbench-dev.cer)（公开签名证书）
-- [SHA256SUMS.txt](SHA256SUMS.txt)（文件校验值）
+- [AIWorkbench-1.0.6.0.msix](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-1.0.6.0.msix)（87,076,420 字节）
+- [AIWorkbench-dev.cer](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-dev.cer)（公开签名证书）
+- [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 

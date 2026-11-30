@@ -12,9 +12,9 @@ AI Workbench is a Windows desktop launcher that keeps your local AI tools in one
 
 ## Download
 
-- [AIWorkbench-1.0.6.0.msix](AIWorkbench-1.0.6.0.msix) (87,076,420 bytes)
-- [AIWorkbench-dev.cer](AIWorkbench-dev.cer) (public signing certificate)
-- [SHA256SUMS.txt](SHA256SUMS.txt) (checksums)
+- [AIWorkbench-1.0.6.0.msix](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-1.0.6.0.msix) (87,076,420 bytes)
+- [AIWorkbench-dev.cer](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-dev.cer) (public signing certificate)
+- [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
