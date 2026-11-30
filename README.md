@@ -12,38 +12,25 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 ## 下载
 
-- [AIWorkbench-1.0.6.0.msix](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-1.0.6.0.msix)（87,076,420 字节）
-- [AIWorkbench-dev.cer](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-dev.cer)（公开签名证书）
+- [AIWorkbench-Setup-1.0.6.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.0.6.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-### 1. 先信任签名证书
+双击 `AIWorkbench-Setup-1.0.6.0.exe`，跟随安装向导操作：
 
-这个安装包使用自签名开发证书。没有导入证书时，Windows 会拒绝安装，并提示证书不受信任。
+1. 选择语言（中文 / English）
+2. 选择安装目录（默认为 Program Files，可自选）
+3. 选择是否创建桌面快捷方式
+4. 点击“安装”完成
 
-以管理员身份打开 PowerShell 或命令提示符，在安装包所在目录执行：
+> 提示：如果程序中用到内置网页功能，需要系统已安装 Microsoft Edge WebView2 运行时。
+> 安装向导会自动检测；Windows 11 和大多数新版 Windows 10 已自带。
+> 若缺失，安装过程中会提示前往 Microsoft 官方页面下载。
 
-```powershell
-certutil -addstore Root .\AIWorkbench-dev.cer
-certutil -addstore TrustedPeople .\AIWorkbench-dev.cer
-```
+### 启动
 
-也可以双击 `AIWorkbench-dev.cer`，选择“安装证书” → “本地计算机” → “将所有的证书都放入下列存储” → “受信任的根证书颁发机构”，完成导入。
-
-### 2. 安装 MSIX
-
-双击 `AIWorkbench-1.0.6.0.msix`，在应用安装程序中点击“安装”。
-
-如果双击没有反应，可以在 PowerShell 中执行：
-
-```powershell
-Add-AppxPackage -Path .\AIWorkbench-1.0.6.0.msix
-```
-
-### 3. 启动
-
-安装完成后，从开始菜单搜索 **AI 工作台** 启动。
+安装完成后，从开始菜单或桌面快捷方式启动 **AI 工作台**。
 
 ## 使用
 
@@ -74,14 +61,13 @@ Add-AppxPackage -Path .\AIWorkbench-1.0.6.0.msix
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\AIWorkbench-1.0.6.0.msix -Algorithm SHA256
-Get-FileHash .\AIWorkbench-dev.cer -Algorithm SHA256
+Get-FileHash .\AIWorkbench-Setup-1.0.6.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) 中的值。
 
 ## 说明
 
-- 这个仓库只公开安装包，不包含源代码。
-- 安装包使用自签名证书，仅适合个人分发和测试；如果要做正式的公开分发，建议换成受信任的代码签名证书，用户就不需要手动导入根证书。
+- 这个仓库只公开发布安装包，不包含源代码。
+- 安装包为自包含构建，无需安装 .NET 运行时；不需要签名证书，用户直接双击安装即可。
 - 自动扫描按 `Assets/ai-keywords.json` 的关键词识别 AI 工具；没有识别到的应用可以在“添加应用”里手动加入。

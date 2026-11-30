@@ -1,0 +1,4 @@
+dist/
+publish-win-x64/
+*.user
+

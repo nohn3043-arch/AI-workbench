@@ -21,8 +21,7 @@ jobs:
           name: AI 工作台 ${{ github.ref_name }}
           body_path: .github/release-notes.md
           files: |
-            AIWorkbench-*.msix
-            AIWorkbench-dev.cer
+            AIWorkbench-Setup-*.exe
             SHA256SUMS.txt
           fail_on_unmatched_files: true
           draft: false
