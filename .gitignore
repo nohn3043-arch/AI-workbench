@@ -1,4 +1,5 @@
 dist/
 publish-win-x64/
 *.user
+_old_config_backup_*/
 
