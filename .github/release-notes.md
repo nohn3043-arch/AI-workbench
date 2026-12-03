@@ -1,13 +1,13 @@
-## AI 工作台 1.1 / AI Workbench 1.1
+## AI 工作台 1.2 / AI Workbench 1.2
 
-安装包版本 / Installer version: **1.1.0.0**
+安装包版本 / Installer version: **1.2.0.0**
 
-> 本版打磨交互细节：右键菜单重做（去掉图标占位灰块与多余分隔线、改为圆角菜单并加入场滑入动画）；主界面列表拖动更平缓，不再"一下滑到底"。
+> 本版修复托盘与任务栏交互：单击托盘图标即可弹出主窗口（此前需双击）；最小化到任务栏后点击任务栏图标也能正常还原并前置窗口。
 
 ### 安装 / Installation
 
-1. 下载 `AIWorkbench-Setup-1.1.0.0.exe`。
-2. 双击运行，跟随向导选择语言与安装目录（默认 Program Files，可自选）。
+1. 下载 `AIWorkbench-Setup-1.2.0.0.exe`。
+2. 双击运行，跟随向导选择语言与安装目录（默认用户目录，可自选）。
 3. 完成安装后从开始菜单或桌面快捷方式启动 **AI 工作台**。
 
 Installer is a self-contained EXE (Inno Setup). No certificate import and no separate
@@ -16,9 +16,9 @@ install directory yourself.
 
 ### 本版更新 / What's new
 
-- 右键菜单：移除默认图标占位灰块与分隔线，改为圆角菜单并加入场滑入动画（240ms 缓动）
-- 主界面列表：降低拖动惯性与位移比，滚动更平缓
-- 版本号升级至 1.1.0.0
+- 托盘图标：单击即弹出主窗口（保留双击行为）
+- 任务栏：最小化后点击任务栏图标可正常还原并前置窗口（修复自定义无边框窗口不还原的问题）
+- 版本号升级至 1.2.0.0
 
 完整说明 / Full guide:
 [中文](https://github.com/nohn3043-arch/AI-workbench/blob/main/README.md) ·
