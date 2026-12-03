@@ -31,3 +31,17 @@ jobs:
           draft: false
           prerelease: false
           make_latest: true
+
+      - name: Remove stale assets not matching this version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          keep="AIWorkbench-Setup-${{ steps.ver.outputs.version }}.exe"
+          keep2="SHA256SUMS.txt"
+          gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' \
+            | while read -r asset; do
+                if [ "$asset" != "$keep" ] && [ "$asset" != "$keep2" ]; then
+                  echo "deleting stale asset: $asset"
+                  gh release delete-asset "$GITHUB_REF_NAME" "$asset" --repo "$GITHUB_REPOSITORY" --yes
+                fi
+              done
