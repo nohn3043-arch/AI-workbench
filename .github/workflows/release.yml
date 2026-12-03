@@ -15,13 +15,17 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Resolve version from tag
+        id: ver
+        run: echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           name: AI 工作台 ${{ github.ref_name }}
           body_path: .github/release-notes.md
           files: |
-            AIWorkbench-Setup-*.exe
+            AIWorkbench-Setup-${{ steps.ver.outputs.version }}.exe
             SHA256SUMS.txt
           fail_on_unmatched_files: true
           draft: false
