@@ -1,1 +1,1 @@
-d478028ec3f15b29f26d0198134ea3972a33088ba9e500f6f424d63bc533a786  AIWorkbench-Setup-1.2.3.0.exe
+0f2c1d8d0d8f85da6f0b57848504cdc8bc645b93967cacfe1c806ac5b36888ee  AIWorkbench-Setup-1.2.4.0.exe

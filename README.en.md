@@ -12,12 +12,12 @@ AI Workbench is a Windows desktop launcher that keeps your local AI tools in one
 
 ## Download
 
-- [AIWorkbench-Setup-1.2.3.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.3.0.exe) (self-contained installer, no .NET required)
+- [AIWorkbench-Setup-1.2.4.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.4.0.exe) (self-contained installer, no .NET required)
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
-Double-click `AIWorkbench-Setup-1.2.3.0.exe` and follow the wizard:
+Double-click `AIWorkbench-Setup-1.2.4.0.exe` and follow the wizard:
 
 1. Choose your language (English / 中文)
 2. Choose the install directory (defaults to Program Files; you can pick any location)
@@ -63,7 +63,7 @@ Open **Settings → Apps → Installed apps**, find **AI Workbench**, and choose
 In PowerShell:
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.3.0.exe -Algorithm SHA256
+Get-FileHash .\AIWorkbench-Setup-1.2.4.0.exe -Algorithm SHA256
 ```
 
 Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).
