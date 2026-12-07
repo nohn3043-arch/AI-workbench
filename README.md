@@ -12,12 +12,12 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 ## 下载
 
-- [AIWorkbench-Setup-1.2.2.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.2.0.exe)（安装包，自包含，无需 .NET）
+- [AIWorkbench-Setup-1.2.3.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.3.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `AIWorkbench-Setup-1.2.2.0.exe`，跟随安装向导操作：
+双击 `AIWorkbench-Setup-1.2.3.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -38,7 +38,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 - **分类**：顶部“全部 / 编程助手 / AI 对话 / 效率工具”可以筛选；右侧可切换网格或列表。
 - **添加应用**：点击“添加应用”，可选择 exe、快捷方式或 Store 应用，填写名称、路径、进程名和分类。
 - **编辑 / 删除**：在应用卡片上右键，可以编辑、删除或打开所在目录。
-- **签到**：点击“签到”打开清单；点“打开应用”启动对应工具，完成后手动勾选，状态按天保存。
+- **签到**：点击“签到”打开清单；点“打开应用”启动对应工具，完成后手动勾选，状态按天保存。清单本身存放在 `%APPDATA%\ai-workbench\signin-sites.json`，可直接编辑增删条目，改完重开窗口生效，不需要重装或升级。
 - **搜索**：顶部搜索框按应用名称和备注过滤。
 - **主题 / 托盘**：可以切换深色或浅色；关闭主窗口后应用会留在系统托盘。
 
@@ -48,6 +48,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 - 应用清单：`%APPDATA%\ai-workbench\apps.json`
 - 签到状态：`%APPDATA%\ai-workbench\signin-state.json`
+- 签到清单：`%APPDATA%\ai-workbench\signin-sites.json`
 - 扫描日志：`%APPDATA%\ai-workbench\scan.log`
 
 卸载应用不会自动删除这些配置；需要彻底清理时，手动删除 `%APPDATA%\ai-workbench` 即可。
@@ -61,7 +62,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.2.0.exe -Algorithm SHA256
+Get-FileHash .\AIWorkbench-Setup-1.2.3.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) 中的值。
@@ -71,3 +72,4 @@ Get-FileHash .\AIWorkbench-Setup-1.2.2.0.exe -Algorithm SHA256
 - 这个仓库只公开发布安装包，不包含源代码。
 - 安装包为自包含构建，无需安装 .NET 运行时；不需要签名证书，用户直接双击安装即可。
 - 自动扫描按 `Assets/ai-keywords.json` 的关键词识别 AI 工具；没有识别到的应用可以在“添加应用”里手动加入。
+- 签到清单按 `signin-sites.json` 读取：`appId` 对应应用清单里的 `id`；把某条的 `enabled` 设为 `false` 可临时隐藏而不用删除。

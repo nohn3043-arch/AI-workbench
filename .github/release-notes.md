@@ -1,12 +1,12 @@
-## AI 工作台 1.2.2 / AI Workbench 1.2.2
+## AI 工作台 1.2.3 / AI Workbench 1.2.3
 
-安装包版本 / Installer version: **1.2.2.0**
+安装包版本 / Installer version: **1.2.3.0**
 
-> 本版修复任务栏图标唤起：窗口隐藏到托盘后，点击任务栏固定图标可正常弹出主窗口（此前静默无反应）。
+> 本版把签到清单从程序内置常量改为外置 JSON，可在不重新编译、不重新安装的前提下直接增删条目。
 
 ### 安装 / Installation
 
-1. 下载 `AIWorkbench-Setup-1.2.2.0.exe`。
+1. 下载 `AIWorkbench-Setup-1.2.3.0.exe`。
 2. 双击运行，跟随向导选择语言与安装目录（默认用户目录，可自选）。
 3. 完成安装后从开始菜单或桌面快捷方式启动 **AI 工作台**。
 
@@ -16,9 +16,11 @@ install directory yourself.
 
 ### 本版更新 / What's new
 
-- 任务栏：窗口隐藏到托盘后点击任务栏图标可弹出主窗口（新增跨实例显示信号：第二实例唤醒运行中的第一实例，修复隐藏窗口句柄为 0 导致的静默失败）
-- 托盘：单击托盘图标弹出主窗口（沿用 1.2.1 行为）
-- 版本号升级至 1.2.2.0
+- 签到清单外置：改为读取 `%APPDATA%\ai-workbench\signin-sites.json`（缺省时用程序目录 `Assets\signin-sites.json`，再缺省时回退内置清单）；改完 JSON 重开签到窗口即生效，无需重新编译或打包
+- 签到清单支持 `enabled: false`，可临时隐藏条目而不删除
+- 签到窗口内直接显示当前清单文件路径
+- 清单调整：移除 Qoder CN，新增「商汤小浣熊」（`appId=raccoon`）
+- 版本号升级至 1.2.3.0
 
 完整说明 / Full guide:
 [中文](https://github.com/nohn3043-arch/AI-workbench/blob/main/README.md) ·

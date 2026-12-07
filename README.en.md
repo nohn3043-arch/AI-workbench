@@ -12,12 +12,12 @@ AI Workbench is a Windows desktop launcher that keeps your local AI tools in one
 
 ## Download
 
-- [AIWorkbench-Setup-1.2.2.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.2.0.exe) (self-contained installer, no .NET required)
+- [AIWorkbench-Setup-1.2.3.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.3.0.exe) (self-contained installer, no .NET required)
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
-Double-click `AIWorkbench-Setup-1.2.2.0.exe` and follow the wizard:
+Double-click `AIWorkbench-Setup-1.2.3.0.exe` and follow the wizard:
 
 1. Choose your language (English / 中文)
 2. Choose the install directory (defaults to Program Files; you can pick any location)
@@ -39,7 +39,7 @@ After installation, start **AI Workbench** from the Start menu or the desktop sh
 - **Categories**: use the top chips (All / Coding / AI Chat / Productivity); switch between grid and list view on the right.
 - **Add apps**: click **Add app** to add an exe, shortcut or Store app, with name, path, process name and category.
 - **Edit or remove**: right-click a card to edit, delete or open its folder.
-- **Sign-in checklist**: click **Check-in**; launch the app with **Open app**, then tick the checkbox manually. State is saved per day.
+- **Sign-in checklist**: click **Check-in**; launch the app with **Open app**, then tick the checkbox manually. State is saved per day. The checklist itself lives in `%APPDATA%\ai-workbench\signin-sites.json` — edit it to add or remove entries and reopen the window; no rebuild or reinstall needed.
 - **Search**: filter by app name and note from the top search box.
 - **Theme and tray**: switch light/dark themes; closing the main window keeps the app in the system tray.
 
@@ -49,6 +49,7 @@ Everything stays local:
 
 - App list: `%APPDATA%\ai-workbench\apps.json`
 - Sign-in state: `%APPDATA%\ai-workbench\signin-state.json`
+- Sign-in checklist: `%APPDATA%\ai-workbench\signin-sites.json`
 - Scan log: `%APPDATA%\ai-workbench\scan.log`
 
 Uninstalling the app does not remove these files. Delete `%APPDATA%\ai-workbench` manually if you want a clean reset.
@@ -62,7 +63,7 @@ Open **Settings → Apps → Installed apps**, find **AI Workbench**, and choose
 In PowerShell:
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.2.0.exe -Algorithm SHA256
+Get-FileHash .\AIWorkbench-Setup-1.2.3.0.exe -Algorithm SHA256
 ```
 
 Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).
@@ -73,3 +74,4 @@ Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).
 - The installer is a self-contained build; no .NET runtime and no signing certificate are
   required — users just double-click and install.
 - Automatic discovery uses the keyword list in `Assets/ai-keywords.json`. Apps that are not recognized can be added manually with **Add app**.
+- The sign-in checklist is read from `signin-sites.json`: `appId` matches the `id` in the app list; set `enabled` to `false` to hide an entry without deleting it.
