@@ -12,12 +12,12 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 ## 下载
 
-- [AIWorkbench-Setup-1.2.5.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.5.0.exe)（安装包，自包含，无需 .NET）
+- [AIWorkbench-Setup-1.2.6.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.6.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `AIWorkbench-Setup-1.2.5.0.exe`，跟随安装向导操作：
+双击 `AIWorkbench-Setup-1.2.6.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -62,7 +62,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.5.0.exe -Algorithm SHA256
+Get-FileHash .\AIWorkbench-Setup-1.2.6.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) 中的值。
