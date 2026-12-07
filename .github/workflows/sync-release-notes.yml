@@ -18,9 +18,28 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Update latest release notes
+      - name: Resolve target tag from notes
+        id: target
+        run: |
+          line="$(grep -m1 'Installer version' .github/release-notes.md || true)"
+          version="$(printf '%s' "$line" | grep -oE '[0-9]+\.[0-9]+\.[0-9]+(\.[0-9]+)?' | head -1)"
+          if [ -z "$version" ]; then
+            echo "::error::无法从 .github/release-notes.md 解析安装包版本"
+            exit 1
+          fi
+          # 1.2.4.0 -> v1.2.4；只有三段时原样使用
+          tag="v$(printf '%s' "$version" | sed -E 's/(\.[0-9]+)$//')"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "解析到目标标签：$tag"
+
+      - name: Update that release if it exists
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tag="$(gh release view --json tagName --jq .tagName)"
-          gh release edit "$tag" --notes-file .github/release-notes.md
+          tag="${{ steps.target.outputs.tag }}"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --notes-file .github/release-notes.md
+            echo "已更新 $tag 的说明"
+          else
+            echo "release $tag 尚未创建，跳过（等该版本发布后再同步）"
+          fi
