@@ -1,1 +1,1 @@
-ba0e7346d5852f77b9b31bf66bd7b08e1bc6445181554bec9c976f9eb86ab7b0  AIWorkbench-Setup-1.2.8.0.exe
+d6ddd7702e9f9549464e13191d6fb4f8c823611a1e46c5eaa682c43ee9bd359b  AIWorkbench-Setup-1.2.9.0.exe
