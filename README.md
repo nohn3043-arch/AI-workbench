@@ -12,12 +12,12 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 ## 下载
 
-- [AIWorkbench-Setup-1.2.10.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.10.0.exe)（安装包，自包含，无需 .NET）
+- [AIWorkbench-Setup-1.2.17.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.17.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `AIWorkbench-Setup-1.2.10.0.exe`，跟随安装向导操作：
+双击 `AIWorkbench-Setup-1.2.17.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -40,6 +40,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 - **编辑 / 删除**：在应用卡片上右键，可以编辑、删除或打开所在目录。
 - **签到**：点击“签到”打开清单；点“打开应用”启动对应工具，完成后手动勾选，状态按天保存。清单本身存放在 `%APPDATA%\ai-workbench\signin-sites.json`，可直接编辑增删条目，改完重开窗口生效，不需要重装或升级。
 - **搜索**：顶部搜索框按应用名称和备注过滤。
+- **个性化**：在设置里选主题强调色（默认蓝 / 紫 / 绿 / 橙 / 红 / 粉 / 青）与图标颜色样式。
 - **主题 / 托盘**：可以切换深色或浅色；关闭主窗口后应用会留在系统托盘。
 
 ## 数据位置
@@ -62,7 +63,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.10.0.exe -Algorithm SHA256
+Get-FileHash .\AIWorkbench-Setup-1.2.17.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) 中的值。

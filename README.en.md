@@ -12,12 +12,12 @@ AI Workbench is a Windows desktop launcher that keeps your local AI tools in one
 
 ## Download
 
-- [AIWorkbench-Setup-1.2.10.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.10.0.exe) (self-contained installer, no .NET required)
+- [AIWorkbench-Setup-1.2.17.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.17.0.exe) (self-contained installer, no .NET required)
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
-Double-click `AIWorkbench-Setup-1.2.10.0.exe` and follow the wizard:
+Double-click `AIWorkbench-Setup-1.2.17.0.exe` and follow the wizard:
 
 1. Choose your language (English / 中文)
 2. Choose the install directory (defaults to Program Files; you can pick any location)
@@ -41,6 +41,7 @@ After installation, start **AI Workbench** from the Start menu or the desktop sh
 - **Edit or remove**: right-click a card to edit, delete or open its folder.
 - **Sign-in checklist**: click **Check-in**; launch the app with **Open app**, then tick the checkbox manually. State is saved per day. The checklist itself lives in `%APPDATA%\ai-workbench\signin-sites.json` — edit it to add or remove entries and reopen the window; no rebuild or reinstall needed.
 - **Search**: filter by app name and note from the top search box.
+- **Personalization**: pick an accent color (default blue / purple / green / orange / red / pink / cyan) and an icon color style in settings.
 - **Theme and tray**: switch light/dark themes; closing the main window keeps the app in the system tray.
 
 ## Data locations
@@ -63,7 +64,7 @@ Open **Settings → Apps → Installed apps**, find **AI Workbench**, and choose
 In PowerShell:
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.10.0.exe -Algorithm SHA256
+Get-FileHash .\AIWorkbench-Setup-1.2.17.0.exe -Algorithm SHA256
 ```
 
 Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).
