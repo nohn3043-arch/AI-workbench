@@ -35,10 +35,10 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          name: AI 工作台 ${{ github.ref_name }}
+          name: One Step Less ${{ github.ref_name }}
           body_path: .github/release-notes.md
           files: |
-            AIWorkbench-Setup-${{ steps.ver.outputs.version }}*.exe
+            OneStepLess-Setup-${{ steps.ver.outputs.version }}*.exe
             SHA256SUMS.txt
           fail_on_unmatched_files: true
           draft: false
@@ -49,7 +49,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          keep="AIWorkbench-Setup-${{ steps.ver.outputs.version }}."
+          keep="OneStepLess-Setup-${{ steps.ver.outputs.version }}."
           gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' \
             | while read -r asset; do
                 case "$asset" in

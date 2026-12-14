@@ -1,8 +1,8 @@
-# AI Workbench User Guide
+# One Step Less User Guide
 
 [中文](README.md) | **English**
 
-AI Workbench is a Windows desktop launcher that keeps your local AI tools in one place, with categories, search, running status and a daily sign-in checklist.
+One Step Less is a Windows desktop launcher that keeps your local AI tools in one place, with categories, search, running status and a daily sign-in checklist.
 
 ## Requirements
 
@@ -12,12 +12,12 @@ AI Workbench is a Windows desktop launcher that keeps your local AI tools in one
 
 ## Download
 
-- [AIWorkbench-Setup-1.2.17.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.17.0.exe) (self-contained installer, no .NET required)
-- [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) (checksums)
+- [OneStepLess-Setup-1.3.0.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.0.0.exe) (self-contained installer, no .NET required)
+- [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
-Double-click `AIWorkbench-Setup-1.2.17.0.exe` and follow the wizard:
+Double-click `OneStepLess-Setup-1.3.0.0.exe` and follow the wizard:
 
 1. Choose your language (English / 中文)
 2. Choose the install directory (defaults to Program Files; you can pick any location)
@@ -31,7 +31,7 @@ Double-click `AIWorkbench-Setup-1.2.17.0.exe` and follow the wizard:
 
 ### Launch
 
-After installation, start **AI Workbench** from the Start menu or the desktop shortcut.
+After installation, start **One Step Less** from the Start menu or the desktop shortcut.
 
 ## Usage
 
@@ -39,7 +39,7 @@ After installation, start **AI Workbench** from the Start menu or the desktop sh
 - **Categories**: use the top chips (All / Coding / AI Chat / Productivity); switch between grid and list view on the right.
 - **Add apps**: click **Add app** to add an exe, shortcut or Store app, with name, path, process name and category.
 - **Edit or remove**: right-click a card to edit, delete or open its folder.
-- **Sign-in checklist**: click **Check-in**; launch the app with **Open app**, then tick the checkbox manually. State is saved per day. The checklist itself lives in `%APPDATA%\ai-workbench\signin-sites.json` — edit it to add or remove entries and reopen the window; no rebuild or reinstall needed.
+- **Sign-in checklist**: click **Check-in**; launch the app with **Open app**, then tick the checkbox manually. State is saved per day. The checklist itself lives in `%APPDATA%\one-step-less\signin-sites.json` — edit it to add or remove entries and reopen the window; no rebuild or reinstall needed.
 - **Search**: filter by app name and note from the top search box.
 - **Personalization**: pick an accent color (default blue / purple / green / orange / red / pink / cyan) and an icon color style in settings.
 - **Theme and tray**: switch light/dark themes; closing the main window keeps the app in the system tray.
@@ -48,23 +48,23 @@ After installation, start **AI Workbench** from the Start menu or the desktop sh
 
 Everything stays local:
 
-- App list: `%APPDATA%\ai-workbench\apps.json`
-- Sign-in state: `%APPDATA%\ai-workbench\signin-state.json`
-- Sign-in checklist: `%APPDATA%\ai-workbench\signin-sites.json`
-- Scan log: `%APPDATA%\ai-workbench\scan.log`
+- App list: `%APPDATA%\one-step-less\apps.json`
+- Sign-in state: `%APPDATA%\one-step-less\signin-state.json`
+- Sign-in checklist: `%APPDATA%\one-step-less\signin-sites.json`
+- Scan log: `%APPDATA%\one-step-less\scan.log`
 
-Uninstalling the app does not remove these files. Delete `%APPDATA%\ai-workbench` manually if you want a clean reset.
+Uninstalling the app does not remove these files. Delete `%APPDATA%\one-step-less` manually if you want a clean reset.
 
 ## Uninstall
 
-Open **Settings → Apps → Installed apps**, find **AI Workbench**, and choose **Uninstall**.
+Open **Settings → Apps → Installed apps**, find **One Step Less**, and choose **Uninstall**.
 
 ## Verify the download
 
 In PowerShell:
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.17.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.0.0.exe -Algorithm SHA256
 ```
 
 Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).

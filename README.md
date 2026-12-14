@@ -1,8 +1,8 @@
-# AI 工作台 使用说明
+# One Step Less 使用说明
 
 [English](README.en.md) | **中文**
 
-AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集中到一个窗口里，支持分类、搜索、启动状态和每日签到清单。
+One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集中到一个窗口里，支持分类、搜索、启动状态和每日签到清单。
 
 ## 系统要求
 
@@ -12,12 +12,12 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 ## 下载
 
-- [AIWorkbench-Setup-1.2.17.0.exe](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/AIWorkbench-Setup-1.2.17.0.exe)（安装包，自包含，无需 .NET）
-- [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt)（文件校验值）
+- [OneStepLess-Setup-1.3.0.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.0.0.exe)（安装包，自包含，无需 .NET）
+- [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `AIWorkbench-Setup-1.2.17.0.exe`，跟随安装向导操作：
+双击 `OneStepLess-Setup-1.3.0.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -30,7 +30,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 ### 启动
 
-安装完成后，从开始菜单或桌面快捷方式启动 **AI 工作台**。
+安装完成后，从开始菜单或桌面快捷方式启动 **One Step Less**。
 
 ## 使用
 
@@ -38,7 +38,7 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 - **分类**：顶部“全部 / 编程助手 / AI 对话 / 效率工具”可以筛选；右侧可切换网格或列表。
 - **添加应用**：点击“添加应用”，可选择 exe、快捷方式或 Store 应用，填写名称、路径、进程名和分类。
 - **编辑 / 删除**：在应用卡片上右键，可以编辑、删除或打开所在目录。
-- **签到**：点击“签到”打开清单；点“打开应用”启动对应工具，完成后手动勾选，状态按天保存。清单本身存放在 `%APPDATA%\ai-workbench\signin-sites.json`，可直接编辑增删条目，改完重开窗口生效，不需要重装或升级。
+- **签到**：点击“签到”打开清单；点“打开应用”启动对应工具，完成后手动勾选，状态按天保存。清单本身存放在 `%APPDATA%\one-step-less\signin-sites.json`，可直接编辑增删条目，改完重开窗口生效，不需要重装或升级。
 - **搜索**：顶部搜索框按应用名称和备注过滤。
 - **个性化**：在设置里选主题强调色（默认蓝 / 紫 / 绿 / 橙 / 红 / 粉 / 青）与图标颜色样式。
 - **主题 / 托盘**：可以切换深色或浅色；关闭主窗口后应用会留在系统托盘。
@@ -47,26 +47,26 @@ AI 工作台是一个 Windows 桌面启动器，把本机安装的 AI 工具集�
 
 所有配置都保存在本机：
 
-- 应用清单：`%APPDATA%\ai-workbench\apps.json`
-- 签到状态：`%APPDATA%\ai-workbench\signin-state.json`
-- 签到清单：`%APPDATA%\ai-workbench\signin-sites.json`
-- 扫描日志：`%APPDATA%\ai-workbench\scan.log`
+- 应用清单：`%APPDATA%\one-step-less\apps.json`
+- 签到状态：`%APPDATA%\one-step-less\signin-state.json`
+- 签到清单：`%APPDATA%\one-step-less\signin-sites.json`
+- 扫描日志：`%APPDATA%\one-step-less\scan.log`
 
-卸载应用不会自动删除这些配置；需要彻底清理时，手动删除 `%APPDATA%\ai-workbench` 即可。
+卸载应用不会自动删除这些配置；需要彻底清理时，手动删除 `%APPDATA%\one-step-less` 即可。
 
 ## 卸载
 
-打开“设置 → 应用 → 已安装的应用”，找到 **AI 工作台**，选择“卸载”。
+打开“设置 → 应用 → 已安装的应用”，找到 **One Step Less**，选择“卸载”。
 
 ## 校验文件
 
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\AIWorkbench-Setup-1.2.17.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.0.0.exe -Algorithm SHA256
 ```
 
-对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/AI-workbench/releases/latest/download/SHA256SUMS.txt) 中的值。
+对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) 中的值。
 
 ## 说明
 
