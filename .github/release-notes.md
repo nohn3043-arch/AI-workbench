@@ -22,7 +22,6 @@ Installer is a self-contained EXE (Inno Setup). No certificate import and no sep
 - 新增「个性化设置」窗口：主题强调色 7 种预设、图标颜色样式可选（承接 1.2.17）
 - 应用编辑拆为独立窗口；主窗口布局优化，窗口变窄时自动切换紧凑布局
 - 更换安装器 AppId：全新应用身份，升级后与旧版「AI 工作台」在卸载列表中并存，旧版可自行卸载
-- 构建目标从 .NET 10 回到 .NET 8（自包含发布，对使用者无差别）
 
 完整说明 / Full guide:
 [中文](https://github.com/nohn3043-arch/One-step-less/blob/main/README.md) ·
