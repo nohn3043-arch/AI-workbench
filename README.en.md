@@ -12,12 +12,12 @@ One Step Less is a Windows desktop launcher that keeps your local AI tools in on
 
 ## Download
 
-- [OneStepLess-Setup-1.3.2.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.2.0.exe) (self-contained installer, no .NET required)
+- [OneStepLess-Setup-1.3.3.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.3.0.exe) (self-contained installer, no .NET required)
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
-Double-click `OneStepLess-Setup-1.3.2.0.exe` and follow the wizard:
+Double-click `OneStepLess-Setup-1.3.3.0.exe` and follow the wizard:
 
 1. Choose your language (English / 中文)
 2. Choose the install directory (defaults to Program Files; you can pick any location)
@@ -37,6 +37,7 @@ After installation, start **One Step Less** from the Start menu or the desktop s
 
 - **Automatic discovery**: at every launch the app scans Start menu shortcuts, Microsoft Store apps and uninstall registry entries, then adds recognized AI tools. Existing custom entries are preserved and duplicates are skipped. The first scan may take a few seconds.
 - **Two modules**: switch between **AI Apps** and **Web-AI** in the left sidebar. AI Apps manages locally installed tools; Web-AI manages web-based AI, each with its own toolbar and grid/list view.
+- **Narrow icon rail**: the sidebar collapses to a 39 px icon-only rail so the main area gets the width back; toggle it from the title bar and the hidden state is remembered across restarts.
 - **Web-AI**: click **Add web page** to set a name, URL and note, upload a custom icon or fetch the site icon. Right-click a card to change/clear its icon, edit or delete it. **Open** launches the default browser.
 - **Web sign-in**: click **Check-in** to open the web checklist. Use **Open** once per site to sign in (the session is kept), then run a single site or **Check all** to click the check-in button in a background browser. Captchas and QR logins still need manual action; verify the result on the site.
 - **Add apps**: click **Add app** to add an exe, shortcut or Store app, with name, path, process name and category.
@@ -69,7 +70,7 @@ Open **Settings → Apps → Installed apps**, find **One Step Less**, and choos
 In PowerShell:
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.2.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.3.0.exe -Algorithm SHA256
 ```
 
 Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).

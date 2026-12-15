@@ -12,12 +12,12 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 
 ## 下载
 
-- [OneStepLess-Setup-1.3.2.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.2.0.exe)（安装包，自包含，无需 .NET）
+- [OneStepLess-Setup-1.3.3.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.3.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `OneStepLess-Setup-1.3.2.0.exe`，跟随安装向导操作：
+双击 `OneStepLess-Setup-1.3.3.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -36,6 +36,7 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 
 - **自动扫描**：每次启动时会扫描开始菜单、Microsoft Store 应用和卸载注册表，自动补充识别到的 AI 工具；已有的自定义应用不会被覆盖，也不会重复添加。首次启动扫描可能需要几秒钟。
 - **两个模块**：左侧边栏切换「AI 应用」和「Web-AI」。AI 应用管理本机已安装的 AI 工具；Web-AI 管理网页版 AI，两个模块各自拥有独立工具栏和网格 / 列表视图。
+- **窄图标条**：侧边栏收窄为 39 px 的纯图标条，横向空间还给主界面；点标题栏按钮可隐藏 / 显示侧边栏，隐藏状态会记住，重启后保持。
 - **Web-AI**：点「添加网页」填写名称、网址和备注，可上传自定义图标或一键抓取站点图标；卡片右键还能更换 / 清除图标、编辑或删除。点「打开」用默认浏览器打开。
 - **网页签到**：点「签到」打开网页清单，先点「打开」在窗口内登录一次（登录态会保留），之后可单站或一键在后台自动点签到。验证码、扫码登录等仍需人工完成，结果建议回原站核验。
 - **添加应用**：点击“添加应用”，可选择 exe、快捷方式或 Store 应用，填写名称、路径、进程名和分类。
@@ -68,7 +69,7 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.2.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.3.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) 中的值。
