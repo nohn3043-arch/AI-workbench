@@ -12,12 +12,12 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 
 ## 下载
 
-- [OneStepLess-Setup-1.3.0.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.0.0.exe)（安装包，自包含，无需 .NET）
+- [OneStepLess-Setup-1.3.2.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.2.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `OneStepLess-Setup-1.3.0.0.exe`，跟随安装向导操作：
+双击 `OneStepLess-Setup-1.3.2.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -35,7 +35,9 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 ## 使用
 
 - **自动扫描**：每次启动时会扫描开始菜单、Microsoft Store 应用和卸载注册表，自动补充识别到的 AI 工具；已有的自定义应用不会被覆盖，也不会重复添加。首次启动扫描可能需要几秒钟。
-- **分类**：顶部“全部 / 编程助手 / AI 对话 / 效率工具”可以筛选；右侧可切换网格或列表。
+- **两个模块**：左侧边栏切换「AI 应用」和「Web-AI」。AI 应用管理本机已安装的 AI 工具；Web-AI 管理网页版 AI，两个模块各自拥有独立工具栏和网格 / 列表视图。
+- **Web-AI**：点「添加网页」填写名称、网址和备注，可上传自定义图标或一键抓取站点图标；卡片右键还能更换 / 清除图标、编辑或删除。点「打开」用默认浏览器打开。
+- **网页签到**：点「签到」打开网页清单，先点「打开」在窗口内登录一次（登录态会保留），之后可单站或一键在后台自动点签到。验证码、扫码登录等仍需人工完成，结果建议回原站核验。
 - **添加应用**：点击“添加应用”，可选择 exe、快捷方式或 Store 应用，填写名称、路径、进程名和分类。
 - **编辑 / 删除**：在应用卡片上右键，可以编辑、删除或打开所在目录。
 - **签到**：点击“签到”打开清单；点“打开应用”启动对应工具，完成后手动勾选，状态按天保存。清单本身存放在 `%APPDATA%\one-step-less\signin-sites.json`，可直接编辑增删条目，改完重开窗口生效，不需要重装或升级。
@@ -50,6 +52,9 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 - 应用清单：`%APPDATA%\one-step-less\apps.json`
 - 签到状态：`%APPDATA%\one-step-less\signin-state.json`
 - 签到清单：`%APPDATA%\one-step-less\signin-sites.json`
+- 网页清单：`%APPDATA%\one-step-less\web-apps.json`
+- 网页图标：`%APPDATA%\one-step-less\web-icons\`
+- 网页签到状态：`%APPDATA%\one-step-less\web-signin-state.json`
 - 扫描日志：`%APPDATA%\one-step-less\scan.log`
 
 卸载应用不会自动删除这些配置；需要彻底清理时，手动删除 `%APPDATA%\one-step-less` 即可。
@@ -63,7 +68,7 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.0.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.2.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) 中的值。
