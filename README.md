@@ -12,12 +12,12 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 
 ## 下载
 
-- [OneStepLess-Setup-1.3.5.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.5.0.exe)（安装包，自包含，无需 .NET）
+- [OneStepLess-Setup-1.3.6.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.6.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `OneStepLess-Setup-1.3.5.0.exe`，跟随安装向导操作：
+双击 `OneStepLess-Setup-1.3.6.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -38,7 +38,7 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 - **两个模块**：左侧边栏切换「AI 应用」和「Web-AI」。AI 应用管理本机已安装的 AI 工具；Web-AI 管理网页版 AI，两个模块各自拥有独立工具栏和网格 / 列表视图。
 - **窄图标条**：侧边栏收窄为 39 px 的纯图标条，横向空间还给主界面；点标题栏按钮可隐藏 / 显示侧边栏，隐藏状态会记住，重启后保持。
 - **列表视图至少两列**：列表模式下窗口再窄也保持至少两列，不再缩成单列；个性化里原来的“列表模式列数”选项已移除。
-- **顺滑滚动**：滚轮每个刻度只滚一小段（52 DIP），并带约 0.2 秒缓出动画，滚动手感更接近豆包 / ChatGPT。
+- **顺滑滚动**：滚轮每个刻度只滚一小段（32 DIP），并带约 0.5 秒缓出动画，滚动手感更接近豆包 / ChatGPT。
 - **Web-AI**：点「添加网页」填写名称、网址和备注，可上传自定义图标或一键抓取站点图标；卡片右键还能更换 / 清除图标、编辑或删除。点「打开」用默认浏览器打开。
 - **网页签到**：点「签到」打开网页清单，先点「打开」在窗口内登录一次（登录态会保留），之后可单站或一键在后台自动点签到。验证码、扫码登录等仍需人工完成，结果建议回原站核验。
 - **签到可按站点自定义**：不是每个站都有签到福利——点网页卡片右键「编辑」，没有签到的站取消勾选「该站有签到福利」即可不列入清单（也不参与一键签到）；签到按钮文案特殊的站，可在「签到按钮文字」里填自己的词（逗号分隔，如 `每日登录,领积分`），留空用默认的 签到 / 领取 / 打卡。
@@ -72,7 +72,7 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.5.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.6.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) 中的值。

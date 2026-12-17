@@ -12,12 +12,12 @@ One Step Less is a Windows desktop launcher that keeps your local AI tools in on
 
 ## Download
 
-- [OneStepLess-Setup-1.3.5.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.5.0.exe) (self-contained installer, no .NET required)
+- [OneStepLess-Setup-1.3.6.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.6.0.exe) (self-contained installer, no .NET required)
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
-Double-click `OneStepLess-Setup-1.3.5.0.exe` and follow the wizard:
+Double-click `OneStepLess-Setup-1.3.6.0.exe` and follow the wizard:
 
 1. Choose your language (English / 中文)
 2. Choose the install directory (defaults to Program Files; you can pick any location)
@@ -39,7 +39,7 @@ After installation, start **One Step Less** from the Start menu or the desktop s
 - **Two modules**: switch between **AI Apps** and **Web-AI** in the left sidebar. AI Apps manages locally installed tools; Web-AI manages web-based AI, each with its own toolbar and grid/list view.
 - **Narrow icon rail**: the sidebar collapses to a 39 px icon-only rail so the main area gets the width back; toggle it from the title bar and the hidden state is remembered across restarts.
 - **At least two columns in list view**: list mode stays at two columns even at the minimum window width instead of collapsing to one; the old column-count option in Personalization has been removed.
-- **Smooth scrolling**: each wheel notch scrolls a small step (52 DIP) with a ~0.2 s ease-out animation, closer to the feel of Doubao / ChatGPT.
+- **Smooth scrolling**: each wheel notch scrolls a small step (32 DIP) with a ~0.5 s ease-out animation, closer to the feel of Doubao / ChatGPT.
 - **Web-AI**: click **Add web page** to set a name, URL and note, upload a custom icon or fetch the site icon. Right-click a card to change/clear its icon, edit or delete it. **Open** launches the default browser.
 - **Web sign-in**: click **Check-in** to open the web checklist. Use **Open** once per site to sign in (the session is kept), then run a single site or **Check all** to click the check-in button in a background browser. Captchas and QR logins still need manual action; verify the result on the site.
 - **Per-site sign-in settings**: not every AI site has a check-in bonus — right-click a web card → **Edit**, then untick **This site has a check-in bonus** to drop it from the checklist (and from Check all). If the site uses different button text, fill **Check-in button words** (comma separated, e.g. `Daily login,Claim`); leave it empty to use the default `签到 / 领取 / 打卡`.
@@ -73,7 +73,7 @@ Open **Settings → Apps → Installed apps**, find **One Step Less**, and choos
 In PowerShell:
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.5.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.6.0.exe -Algorithm SHA256
 ```
 
 Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).
