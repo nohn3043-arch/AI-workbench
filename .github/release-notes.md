@@ -1,10 +1,10 @@
-## One Step Less 1.3.4 / 网页签到可按站点自定义
+## One Step Less 1.3.5 / 列表视图始终至少两列
 
-安装包版本 / Installer version: **1.3.4.0**
+安装包版本 / Installer version: **1.3.5.0**
 
 ### 安装 / Installation
 
-1. 下载 `OneStepLess-Setup-1.3.4.0.exe`。
+1. 下载 `OneStepLess-Setup-1.3.5.0.exe`。
 2. 双击运行，跟随向导选择语言与安装目录（默认用户目录，可自选）。
 3. 完成安装后从开始菜单或桌面快捷方式启动 **One Step Less**。
 
@@ -13,16 +13,17 @@ Installer is a self-contained EXE (Inno Setup). No certificate import and no sep
 
 ### 本版更新 / What's new
 
-- **网页签到可按站点开关**：编辑网页时新增「该站有签到福利」勾选（默认开）。很多 AI 站没有签到——取消勾选后该站不再进网页签到清单、不参与一键签到、卡片也不显示「今日已签」角标
-- **签到按钮文字可自定义**：每个网页新增「签到按钮文字」输入框，逗号 / 空格分隔（如 `每日登录,领积分`）；留空沿用默认的 `签到 / 领取 / 打卡`
-- 网页签到窗口提示随清单变化：没有可签到的站点时提示去「编辑网页」里勾选
-- 沿用 1.3.3 的 39 px 窄图标条与侧边栏隐藏 / 显示；1.3.2 的 Web-AI 模块
+- **列表视图始终至少两列**：列表卡片布局的列数下限锁死为 2，窗口拉到最窄（700 px）也保持两列，不再退回单列；AI 应用与 Web-AI 两个列表同步生效
+- 修复此前“列表模式列数 = 两列”的设置在窄窗口下不生效的问题（面板最小列宽一直停留在旧默认值 430，宽度不足约 920 就只剩一列）
+- 个性化设置里移除已无意义的「列表模式列数」单列 / 两列选项
+- **滚轮滚动变慢变顺**：每个滚轮刻度只滚动 52 DIP，再用约 0.2 秒的缓出动画补完（类似豆包 / ChatGPT 的手感）；AI 应用与 Web-AI 的网格、列表视图都生效
+- 修复从 One Step Less 启动 Electron 类应用时，继承的 `ELECTRON_RUN_AS_NODE` 环境变量导致目标应用被降级为 Node 模式而静默秒退的问题
+- 沿用 1.3.4 的网页签到按站点自定义、1.3.3 的 39 px 侧边栏与 1.3.2 的 Web-AI 模块
 
 ### 说明 / Notes
 
-- 新字段存在 `web-apps.json` 里（`signinEnabled`、`signinKeywords`），旧数据缺省按「有签到、默认关键词」处理，无需迁移
-- 需要更复杂的按钮逻辑时，仍可在「编辑网页」的「签到脚本」里写完整脚本（留空即用通用脚本）
-- 安装包自带 .NET 运行时；内置网页功能需要系统已安装 Microsoft Edge WebView2 运行时
+- 仍需要留出至少 700 px 的窗口宽度（应用最小宽度）；两列时每张列表卡片约 305–316 DIP 宽，备注文字会按剩余空间自动省略
+- 配置文件里的旧字段 `listColumns` 会被忽略，无需手动清理
 
 完整说明 / Full guide:
 [中文](https://github.com/nohn3043-arch/One-step-less/blob/main/README.md) ·
@@ -31,7 +32,7 @@ Installer is a self-contained EXE (Inno Setup). No certificate import and no sep
 ### 校验 / Checksum
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.4.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.5.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt)。
