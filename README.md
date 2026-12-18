@@ -12,12 +12,12 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 
 ## 下载
 
-- [OneStepLess-Setup-1.3.7.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.7.0.exe)（安装包，自包含，无需 .NET）
+- [OneStepLess-Setup-1.3.8.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.8.0.exe)（安装包，自包含，无需 .NET）
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt)（文件校验值）
 
 ## 安装
 
-双击 `OneStepLess-Setup-1.3.7.0.exe`，跟随安装向导操作：
+双击 `OneStepLess-Setup-1.3.8.0.exe`，跟随安装向导操作：
 
 1. 选择语言（中文 / English）
 2. 选择安装目录（默认为 Program Files，可自选）
@@ -73,7 +73,7 @@ One Step Less是一个 Windows 桌面启动器，把本机安装的 AI 工具集
 在 PowerShell 中执行：
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.7.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.8.0.exe -Algorithm SHA256
 ```
 
 对照 [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) 中的值。

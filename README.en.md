@@ -12,12 +12,12 @@ One Step Less is a Windows desktop launcher that keeps your local AI tools in on
 
 ## Download
 
-- [OneStepLess-Setup-1.3.7.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.7.0.exe) (self-contained installer, no .NET required)
+- [OneStepLess-Setup-1.3.8.0.exe](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/OneStepLess-Setup-1.3.8.0.exe) (self-contained installer, no .NET required)
 - [SHA256SUMS.txt](https://github.com/nohn3043-arch/One-step-less/releases/latest/download/SHA256SUMS.txt) (checksums)
 
 ## Installation
 
-Double-click `OneStepLess-Setup-1.3.7.0.exe` and follow the wizard:
+Double-click `OneStepLess-Setup-1.3.8.0.exe` and follow the wizard:
 
 1. Choose your language (English / 中文)
 2. Choose the install directory (defaults to Program Files; you can pick any location)
@@ -74,7 +74,7 @@ Open **Settings → Apps → Installed apps**, find **One Step Less**, and choos
 In PowerShell:
 
 ```powershell
-Get-FileHash .\OneStepLess-Setup-1.3.7.0.exe -Algorithm SHA256
+Get-FileHash .\OneStepLess-Setup-1.3.8.0.exe -Algorithm SHA256
 ```
 
 Compare the result with [SHA256SUMS.txt](SHA256SUMS.txt).
